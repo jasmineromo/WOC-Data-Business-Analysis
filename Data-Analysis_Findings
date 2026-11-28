@@ -1,0 +1,114 @@
+# WOC Data Analysis & Business Findings
+
+**Project:** Wasatch Outfitters Collective – KPMG Consulting Challenge  
+**Team:** The Data Collective  
+**Track:** Track B – AI & Analytics  
+**Prepared by:** Jasmine Romo  
+**Role:** Data & Business Analysis
+
+## 1. Purpose of Analysis
+
+The purpose of this analysis is to identify patterns in WOC's customer support operations and determine how business intelligence and artificial intelligence could improve customer service, reduce repetitive work, and support better business decisions.
+
+A total of 800 customer support records were analyzed using Tableau and SQL.
+
+## 2. Key Business Findings
+
+### Finding 1: Email and phone are the most frequently used support channels
+
+| Channel | Total Tickets | Percentage |
+|---|---:|---:|
+| Email | 316 | 39.5% |
+| Phone | 244 | 30.5% |
+| Instagram DM | 167 | 20.9% |
+| Web Form | 73 | 9.1% |
+| Total | 800 | 100% |
+
+Email and phone account for 70% of all customer support inquiries.
+
+**Business implication:** WOC should prioritize integrating email and phone into a centralized customer relationship management (CRM) system while maintaining support for the remaining channels.
+
+### Finding 2: Email and Instagram have significantly longer resolution times
+
+| Channel | Average Resolution Time |
+|---|---:|
+| Instagram DM | 24.61 hours |
+| Email | 23.56 hours |
+| Phone | 2.06 hours |
+| Web Form | 2.05 hours |
+
+Email and Instagram inquiries take approximately 12 times longer to resolve than phone and web form inquiries. These slower channels represent approximately 60.4% of all support tickets.
+
+**Business implication:** WOC should prioritize AI-assisted responses, automated ticket classification, and ticket routing for email and Instagram to help reduce delays and employee workload.
+
+### Finding 3: Rental availability is the most common customer inquiry
+
+| Inquiry Topic | Total Tickets | Percentage |
+|---|---:|---:|
+| Rental Availability | 329 | 41.13% |
+| Class Registration | 166 | 20.75% |
+| Gear Recommendation | 118 | 14.75% |
+| Late Fee Dispute | 113 | 14.13% |
+| Repair Status | 74 | 9.25% |
+
+Rental availability and class registration account for approximately 62% of all customer inquiries.
+
+**Business implication:** WOC should prioritize these two topics when developing AI-assisted customer support. Connecting the AI system to accurate inventory and class scheduling information could reduce repetitive questions and improve service efficiency.
+
+### Finding 4: Customer satisfaction has room for improvement
+
+| Channel | Average Satisfaction | Recorded Ratings |
+|---|---:|---:|
+| Phone | 3.04/5 | 174 |
+| Instagram DM | 3.01/5 | 124 |
+| Email | 2.97/5 | 221 |
+| Web Form | 2.93/5 | 43 |
+
+The overall average customer satisfaction score is approximately 3 out of 5. Satisfaction scores are relatively similar across all four communication channels.
+
+**Business implication:** WOC should improve the overall consistency and quality of customer support. A centralized CRM could help employees access consistent information and provide more accurate answers.
+
+### Finding 5: Late fee disputes present an opportunity for policy improvement
+
+Out of 113 late fee disputes, 67 resulted in waived fees. This represents approximately 59.3% of late fee disputes.
+
+**Business implication:** WOC should establish clear and consistent late fee policies. AI could assist employees by retrieving relevant policies, but employees should maintain final decision-making authority over fee waivers.
+
+## 3. Business Recommendations
+
+Based on the findings, WOC should:
+
+- Implement a centralized CRM system that connects all four communication channels.
+- Prioritize AI-assisted responses for email and Instagram inquiries.
+- Automate routine rental availability and class registration inquiries using accurate business data.
+- Maintain human oversight for complex inquiries, complaints, and financial decisions.
+- Use Tableau dashboards to monitor ticket volume, resolution times, and customer satisfaction.
+- Use a relational database to organize customer support information and support future business growth.
+
+## 4. Data Limitations
+
+The analysis has several limitations:
+
+- 238 out of 800 customer support records are missing satisfaction ratings.
+- The dataset measures resolution time rather than initial response time.
+- Individual customer identities and employee assignments are not included.
+- The dataset does not provide enough information to calculate actual AI implementation savings.
+- Differences in resolution times may also be influenced by inquiry complexity and staffing.
+
+The findings identify opportunities for improvement but do not guarantee that implementing AI will produce specific results.
+
+## 5. Conclusion
+
+The analysis demonstrates that WOC has opportunities to improve customer support through centralized data management, business intelligence, and responsible AI integration. By prioritizing high-volume inquiries and slower communication channels, WOC could improve operational efficiency and provide a more consistent customer experience.
+
+AI should support employees rather than replace them, with human oversight maintained for decisions requiring judgment.
+
+## 6. Supporting Evidence
+
+The supporting SQL database, database schema, analysis queries, entity relationship diagram, and screenshots are available in this repository.
+
+- [SQL Database and Documentation](sql-database/)
+- [SQL Analysis Screenshots](screenshots/)
+- [Original Customer Support Dataset](data/)
+
+The Tableau dashboard and previous Lab 2 analysis are available in the main team repository.
